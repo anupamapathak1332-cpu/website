@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasty Bites Restaurant</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar */
+
+nav{
+    background:#222;
+    padding:15px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    margin:0;
+}
+
+nav ul li{
+    margin:0 20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+/* Hero Section */
+
+.hero{
+    background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") center/cover;
+    height:400px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:40px;
+    font-weight:bold;
+}
+
+/* Sections */
+
+section{
+    padding:50px;
+    text-align:center;
+}
+
+/* Menu */
+
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.menu-item{
+    border:1px solid #ddd;
+    padding:20px;
+    width:200px;
+}
+
+/* Gallery */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+/* Contact */
+
+.contact input,
+.contact textarea{
+    width:60%;
+    padding:10px;
+    margin:10px;
+}
+
+/* Footer */
+
+footer{
+    background:#222;
+    color:white;
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Hero Banner -->
+
+<div class="hero">
+Welcome to Tasty Bites
+</div>
+
+<!-- About Section -->
+
+<section id="about">
+<h2>About Our Restaurant</h2>
+<p>
+Tasty Bites is known for delicious food, fresh ingredients and a comfortable dining experience.
+We serve Indian, Chinese and Continental dishes prepared by expert chefs.
+</p>
+</section>
+
+<!-- Menu Section -->
+
+<section id="menu">
+<h2>Our Menu</h2>
+
+<div class="menu">
+
+<div class="menu-item">
+<h3>Pizza</h3>
+<p>Cheesy delicious pizza</p>
+</div>
+
+<div class="menu-item">
+<h3>Burger</h3>
+<p>Juicy grilled burger</p>
+</div>
+
+<div class="menu-item">
+<h3>Pasta</h3>
+<p>Italian creamy pasta</p>
+</div>
+
+</div>
+</section>
+
+<!-- Portfolio / Gallery -->
+
+<section id="gallery">
+<h2>Food Gallery</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1">
+<img src="https://images.unsplash.com/photo-1512058564366-c9e3e0465c1c">
+</div>
+
+</section>
+
+<!-- Contact Section -->
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+
+<input type="text" placeholder="Your Name"><br>
+<input type="email" placeholder="Your Email"><br>
+<textarea placeholder="Your Message"></textarea><br>
+
+<button>Send Message</button>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+<p>© 2026 Tasty Bites Restaurant | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
